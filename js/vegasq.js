@@ -19,7 +19,8 @@ $(document).on('tuffero:loaded', function () {
                 { src: 'img/slide/qslide-3.webp' },
                 { src: 'img/slide/qslide-4.webp' },
                 { src: 'img/slide/qslide-5.webp' },
-                { src: 'img/slide/qslide-6.webp' }
+                { src: 'img/slide/qslide-6.webp' },
+                { src: 'img/slide/qslide-7.webp' }
             ],
 
             // Durasi sebelum berpindah ke slide berikutnya
