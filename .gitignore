@@ -18,3 +18,4 @@ desktop.ini
 # Logs & deps
 *.log
 node_modules/
+docs/DEPLOY_NOTES.md
