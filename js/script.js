@@ -219,6 +219,19 @@ if (window.jQuery) {
     /* 5. Social links
        ===================================================== */
 
+    // Nomor WA dipecah dan link disusun di browser, agar bot yang membaca HTML mentah tidak menemukan nomor.
+    const WA_NUMBER = ["62812", "5250", "7880"].join("");
+
+    function waUrl(text) {
+        return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+    }
+
+    function initWhatsAppLinks() {
+        document.querySelectorAll("a[data-wa]").forEach(function (link) {
+            link.href = waUrl(link.dataset.wa);
+        });
+    }
+
     function initPlaceholderLinks() {
         document.querySelectorAll('.social-icons a[href="#"]').forEach(
             function (link) {
@@ -309,7 +322,7 @@ if (window.jQuery) {
                 form.elements.message.value.trim();
 
             window.open(
-                "https://wa.me/6281252507880?text=" + encodeURIComponent(text),
+                waUrl(text),
                 "_blank",
                 "noopener"
             );
@@ -374,6 +387,7 @@ if (window.jQuery) {
         initCurrentYear();
         initNewsletterDialog();
         initAboutButton();
+        initWhatsAppLinks(); // sebelum initPlaceholderLinks: href "#" sudah diganti
         initPlaceholderLinks();
         initFormValidation();
         initConciergeForm();
