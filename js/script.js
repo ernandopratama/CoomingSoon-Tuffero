@@ -309,7 +309,7 @@ if (window.jQuery) {
                 form.elements.message.value.trim();
 
             window.open(
-                "https://wa.me/6285726526802?text=" + encodeURIComponent(text),
+                "https://wa.me/6281252507880?text=" + encodeURIComponent(text),
                 "_blank",
                 "noopener"
             );
